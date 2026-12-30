@@ -30,7 +30,7 @@ jobs:
         with:
           # Версия тулчейна берётся из go.mod и нигде не дублируется числом.
           go-version-file: go.mod
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ env.GOLANGCI_VERSION }}
 
